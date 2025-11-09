@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consultas - Administração</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<h1>Gerenciar Consultas</h1>
+
+<main>
+<section>
+    <h2>Cadastrar Nova Consulta</h2>
+    <form id="form-consulta">
+        <label for="medico">Médico:</label>
+        <select id="medico" required></select>
+
+        <label for="paciente">Paciente:</label>
+        <select id="paciente" required></select>
+
+        <label for="data">Data:</label>
+        <input type="date" id="data" required />
+
+        <label for="hora">Hora:</label>
+        <input type="time" id="hora" required />
+
+        <label for="observacoes">Observações:</label>
+        <textarea id="observacoes" rows="2"></textarea>
+
+        <button type="submit">Salvar Consulta</button>
+    </form>
+</section>
+
+<hr />
+
+<section>
+    <h2>Consultas Cadastradas</h2>
+    <table border="1" width="100%">
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Médico</th>
+            <th>Paciente</th>
+            <th>Data</th>
+            <th>Hora</th>
+            <th>Observações</th>
+        </tr>
+        </thead>
+        <tbody id="tabela-consultas"></tbody>
+    </table>
+</section>
+    <section>
+        <button onclick="window.location.href='admin-dashboard.html'">Voltar ao Painel</button>
+    </section>
+</main>
+
+<script src="js/consultas-admin.js"></script>
+</body>
+</html>

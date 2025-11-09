@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Administrativo - Clínica Vida Plena</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="header">
+    <h1>Clínica Vida Plena - Painel do Administrador</h1>
+    <div>
+        <span id="usuario-logado"></span>
+        <button onclick="logout()">Sair</button>
+    </div>
+</header>
+
+<main class="dashboard">
+    <section>
+        <h2>Gerenciar Médicos</h2>
+        <button onclick="window.location.href='medico.html'">Acessar</button>
+    </section>
+
+    <section>
+        <h2>Gerenciar Pacientes</h2>
+        <button onclick="window.location.href='paciente.html'">Acessar</button>
+    </section>
+
+    <section>
+        <h2>Gerenciar Consultas</h2>
+        <button onclick="window.location.href='consultas-admin.html'">Acessar</button>
+    </section>
+
+    <section>
+        <h2>Gerar Relatório de Consultas</h2>
+        <button onclick="window.location.href='relatorio.html'">Acessar</button>
+    </section>
+</main>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

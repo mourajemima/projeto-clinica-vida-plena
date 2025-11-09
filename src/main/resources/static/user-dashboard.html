@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel do Usuário - Clínica Vida Plena</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="header">
+    <h1>Clínica Vida Plena - Área do Usuário</h1>
+    <div>
+        <span id="usuario-logado"></span>
+        <button onclick="logout()">Sair</button>
+    </div>
+</header>
+
+<main class="dashboard">
+    <section>
+        <h2>Minhas Consultas</h2>
+        <button onclick="window.location.href='consultas-user.html'">Ver Consultas</button>
+    </section>
+</main>
+
+<script src="js/user.js"></script>
+</body>
+</html>

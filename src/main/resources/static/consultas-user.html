@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minhas Consultas - Clínica Vida Plena</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="header">
+    <h1>Minhas Consultas</h1>
+    <div>
+        <span id="usuario-logado"></span>
+        <button onclick="logout()">Sair</button>
+    </div>
+</header>
+
+<main class="dashboard">
+    <section>
+        <h2>Consultas Agendadas</h2>
+        <table id="tabela-consultas">
+            <thead>
+            <tr>
+                <th>Data</th>
+                <th>Hora</th>
+                <th>Médico</th>
+                <th>Observações</th>
+            </tr>
+            </thead>
+            <tbody id="tabela-corpo">
+            <tr><td colspan="4">Carregando...</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <button onclick="window.location.href='user-dashboard.html'">Voltar ao Painel</button>
+    </section>
+</main>
+
+<script src="js/consultas-user.js"></script>
+</body>
+</html>
